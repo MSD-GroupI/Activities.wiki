@@ -9,8 +9,8 @@ We have chosen to use lightweight version of scrum. We have sprint planning meet
 
 # Team
 
-Aleksey Zhuravlev - Scrum master
-Vladyslav Vasyliev - developer
-Liana Gareeva - macosx developer
-Ziyoiddin Yusupov - developer
-Ivan Zusik - developer
+* Aleksey Zhuravlev - Scrum master
+* Vladyslav Vasyliev - developer
+* Liana Gareeva - macosx developer
+* Ziyoiddin Yusupov - developer
+* Ivan Zusik - developer
