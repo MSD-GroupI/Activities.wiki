@@ -1,4 +1,3 @@
-# Github policy
 This page contains rules of project of how you should work with git, branching and pull/push policies.
 
 # Main rules:
